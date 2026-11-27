@@ -1,3 +1,4 @@
+/*Main Page Styles*/
 /* Styling for navigation bar */
 .NavBar {
     background-color: Black;
@@ -67,7 +68,6 @@
 /* footer section */
 .Footer {
     background-color: black;
-    margin-top: 130px;
     height: 2.3in;
     width:100%;
     color: white;
@@ -90,4 +90,18 @@
 }
 .FooterLinks a {
     color: white;
+}
+
+/*Login Page Styles*/
+.LoginPage {
+    background-image: url('Login240.jpg');
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.LoginWrapper {
+    background-color: white;
+    text-align: center;
 }
