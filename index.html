@@ -6,53 +6,52 @@
     <title>240 Store</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    <!--Nav bar section-->
-    <nav class="NavBar">
-        <a href="index.html"><h1>240 Store</h1></a>
-        <div class="NavBarLinks">
-                <a href="login.html">Login</a>
-                <a href="cart.html">Cart</a>
-        </div>
+
+    <!--Header Section-->
+    <header class="siteHeader">
+    <a class="logo" href="index.html"><strong>240 Store</strong></a>
+    <nav aria-label="Main">
+        <ul class="navList">
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart (<span class="cartCount">0</span>)</a></li>
+        </ul>
     </nav>
-    <!--Banner Section-->
-    <section class="SiteBanner">
-        <div class="BannerContent">
-            <h2>The 240 Store</h2>
-            <p>Hub for new and used 240z parts</p>
-        </div>
-        <div class="BannerButton">
-            <a href="products.html"><button>Shop All</button></a>
-        </div>
-    </section>
-    <!--product category section-->
-    <section class="ProductSection">
-        <h2>Products By Category</h2>
-            <button>Driveline</button>
-            <button>Powertrain</button>
-            <button>Electrical</button>
-            <button>Body</button>
-    </section>
-    <!--bottom of page info section-->
-    <footer class="Footer">
-        <div class="FooterContent">
-            <div class="FooterContact">
-                <ul>
-                    <h2>Contact Us</h2>
-                    <h3>Phone:</h3>
-                    <p>999 999 9999</p>
-                    <h3>Email:</h3>
-                    <p>noemail@email.com</p>
-                </ul>
-            </div>
-            <div class="FooterLinks">
-                <ul>
-                    <h2>User Access</h2>
-                    <a href="login.html"><p>My Account</p></a>
-                    <a href="cart.html"><p>My Cart</p></a>
-                </ul>
-            </div>
-        </div>
+    </header>
+
+    <main>
+        <!--Site banner-->
+        <section class="hero">
+            <h1>Welcome to the 240 store</h1>
+            <p><strong>Your hub for new and used 240 parts</strong></p>
+            <a class="button" href="products.html">Shop All</a>
+        </section>
+
+        <!--Homepage Featured Products-->
+        <section class="container">
+            <h2>Featured Products</h2>
+            <div id="featured" class="productGrid"></div>
+        </section>
+
+        <!--Contact us Section-->
+        <section class="container">
+            <h2>Contact Us</h2>
+            <ul class="contact">
+                <li><strong>Phone:</strong><br>(999)999-9999</li>
+                <li><strong>Email</strong><br>240store@email.com</li>
+                <li><strong>Address</strong><br>11 N Dr. Columbus, IN 47201</li>
+            </ul>
+        </section>
+    </main>
+
+    <!--Footer Section-->
+    <footer class="siteFooter">
+        <p><small>240 store is not a real business. Project Created for IvyTech SDEV 2026. HS</small></p>
     </footer>
+
+    <!--Scripts-->
+    <script src="script.js"></script>
+    <script>createProducts("featured", products.slice(0,3))</script>
 </body>
 </html>

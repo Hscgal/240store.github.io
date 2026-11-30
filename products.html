@@ -1,1 +1,49 @@
-products page
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>240 Store | Products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!--Header Section-->
+    <header class="siteHeader">
+    <a class="logo" href="index.html"><strong>240 Store</strong></a>
+    <nav aria-label="Main">
+        <ul class="navList">
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart (<span class="cartCount">0</span>)</a></li>
+        </ul>
+    </nav>
+    </header>
+
+
+ <!--Product Section-->
+    <main class="container">
+        <h1>Products</h1>
+        <div class="filters">
+            <label for="category">Category</label>
+            <select id="category">
+                <option value="all">All</option>
+            </select>
+            <label for="search">Search</label>
+            <input type="search" id="search" placeholder="Search parts">
+        </div>
+    <h2 class="visualHidden">Product listing section</h2>
+    <div id="productList" class="productGrid"></div>
+    <p id="noResults" hidden>No parts match your search.</p>
+  </main>
+  
+
+      <!--Footer Section-->
+    <footer class="siteFooter">
+        <p><small>240 store is not a real business. Project Created for IvyTech SDEV 2026. HS</small></p>
+    </footer>
+
+    <!--Scripts-->
+    <script src="script.js"></script>
+    <script>createProductspage()</script>
+
+</body>
+</html>

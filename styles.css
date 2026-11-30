@@ -1,107 +1,217 @@
-/*Main Page Styles*/
-/* Styling for navigation bar */
-.NavBar {
-    background-color: Black;
-    height: 1in;
-    display: flex;
-    padding: 0 20px;
-    justify-content: space-between;
-    align-items: center;
-}
-.NavBar a {
-    color: white;
-    text-align: center;
-    padding: 14px 16px;
-    text-decoration: none;
-    font-size: 17px;
-}
-.NavBar h1 {
-    color: white;
-    font-size: 24px;
-}
-.NavBarLinks {
-    display: flex;
-    gap: 20px;
+* { 
+  box-sizing: border-box;
 }
 
-/* Styling for site banner */
-.SiteBanner {
-    background-image: url('240Banner.jpeg');
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
-    height: 4in;
-    background-position: top;
-}
-.BannerContent h2 {
-    color: black;
-    font-size: 52px;
-    text-align: center;
-    margin:0;
-}
-.BannerContent p {
-    margin-top: -4.5px;
-    color: black;
-    font-size: 32px;
-    text-align: center;
-}
-.BannerButton button {
-    display: block;
-    margin: 0 auto;
-    margin-top: 180px;
-    padding: 10px 20px;
-    background-color: red;
-    font-size: 24px;
-    border-radius: 3px;
-    color:white;
-}
-/* product section */
-.ProductSection {
-    text-align: center;
-}
-.ProductSection button {
-    align-items: center;
-    margin-right: 34px;
-    width: 125px;
-    height: 125px;
+body {
+  margin: 0;
+  font-size: 1.0rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000;
+  background: #fff;
+  line-height: 1.5;
 }
 
-/* footer section */
-.Footer {
-    background-color: black;
-    height: 2.3in;
-    width:100%;
-    color: white;
-}
-.FooterContent {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-
-}
-.FooterContact {
-    text-align: left;
-}
-.FooterLinks {
-    text-align: right center;
-    margin-right:80px;
-    color: white;
-}
-.FooterLinks a {
-    color: white;
+.container { 
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px;
 }
 
-/*Login Page Styles*/
-.LoginPage {
-    background-image: url('Login240.jpg');
-    min-height: 100vh;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+/* Header and footer for all pages */
+.siteHeader {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  border-bottom: 2px solid #000;
+  background-color: #000;
+  color: #fff;
+  font-size: 1.225rem;
+}
+.siteHeader a {
+  color:#fff;
+}
+.logo { 
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none; 
 }
 
-.LoginWrapper {
-    background-color: white;
-    text-align: center;
+.siteHeader nav a[aria-current="page"] { 
+    font-weight: bold;
+}
+.navList { 
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.siteFooter {
+  margin-top: 40px;
+  padding: 16px;
+  color: #fff;
+  text-align: center;
+  border-top: 2px solid #000;
+  background-color: #000;
+
+}
+
+/* Hero banner for index.html*/
+.hero { 
+  padding: 60px 16px; 
+  text-align: center; 
+  border-bottom: 1px solid #000;
+  background-image: url('./images/240Banner.jpeg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+ }
+.hero h1 { 
+  margin-top: 0; 
+}
+
+/* Button styles (all) */
+.button {
+  display: inline-block;
+  padding: 8px 16px;
+  font-size: 1rem;
+  color: #fff;
+  background: #000;
+  border: 2px solid #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover { 
+  color: #000;
+  background: #fff; 
+}
+.button.secondary { 
+  color: #000; 
+  background: #fff; 
+}
+.button.secondary:hover { 
+  color: #fff; 
+  background: #000; 
+}
+
+/* layout for products */
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.productCard { 
+  padding: 12px;
+  border: 1px solid #000; 
+}
+
+.productCard h3 { 
+  margin: 8px 0 4px; 
+  font-size: 1.05rem; 
+}
+
+.productImage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 140px;
+  border: 1px dashed #000;
+}
+img.productImage {
+  display:block;
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  border: 1px solid #000;
+}
+
+.category { 
+  margin: 0; 
+  font-size: 0.85rem; 
+}
+
+.price { 
+  font-weight: bold;
+}
+
+/* filters */
+.filters { 
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.filters select, .filters input { 
+  padding: 6px;
+  border: 1px solid #000; 
+}
+
+/* Contact section for index.html */
+.contact { 
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.contact li {
+  padding: 12px;
+  border: 1px solid #000;
+}
+
+/* Cart styles for cart.html */
+table { 
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td { 
+  padding: 8px;
+  text-align: left; 
+  border-bottom: 1px solid #000;
+}
+.qty { 
+  display: inline-block;
+  min-width: 24px;
+  text-align: center;
+}
+.qtyBtn { 
+  width: 28px;
+  height: 28px; 
+  border: 1px solid #000; 
+  background: #fff; 
+  cursor: pointer;
+}
+.linkBtn { 
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.summary { 
+  margin-top: 24px;
+  text-align: right;
+}
+
+.visualHidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+[hidden] { 
+  display: none !important;
+}
+
+:focus-visible { 
+  outline: 3px solid #000;
+  outline-offset: 2px; 
 }

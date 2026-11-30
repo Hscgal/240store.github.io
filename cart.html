@@ -1,1 +1,54 @@
-Cart Page
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>240 Store | Cart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!--Header section-->
+    <header class="siteHeader">
+    <a class="logo" href="index.html"><strong>240 Store</strong></a>
+    <nav aria-label="Main">
+        <ul class="navList">
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart (<span class="cartCount">0</span>)</a></li>
+        </ul>
+    </nav>
+    </header>
+
+  <main class="container">
+    <h1>Your cart</h1>
+
+    <p id="emptyCart" hidden>Your cart is empty.<a href="products.html">Browse products</a></p>
+
+    <table id="cartTable" hidden>
+      <caption class="visualHidden">Your cart</caption>
+      <thead>
+        <tr>
+          <th>Part</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Subtotal</th>
+          <th><span class="visualHidden">Remove</span></th>
+        </tr>
+      </thead>
+      <tbody id="cartBody"></tbody>
+    </table>
+
+    <div id="cartSummary" class="summary" hidden>
+      <p>Total: <strong id="cartTotal">$0.00</strong></p>
+      <button id="checkoutBtn" class="button">Checkout</button>
+      <button id="clearBtn" class="button secondary">Clear cart</button>
+    </div>
+  </main>
+
+  <footer class="siteFooter">
+    <p><small>240 store is not a real business. Project Created for IvyTech SDEV 2026. HS</small></p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>createCartpage();</script>
+</body>
+</html>
