@@ -21,10 +21,12 @@ function createProducts(containerId, list) {
     const card = document.createElement("article");
     card.className = "productCard";
     card.innerHTML = `
-      ${p.image
-        ? `<img class="productImage" src="${p.image}" alt="${p.name}">`
-        : `<div class="productImage">No image</div>`}
-      <h3>${p.name}</h3>
+      <a class="cardLink" href="product.html#${p.id}">
+        ${p.image
+          ? `<img class="productImage" src="${p.image}" alt="${p.name}">`
+          : `<div class="productImage">No image</div>`}
+        <h3>${p.name}</h3>
+      </a>
       <p class="category">${p.category}</p>
       <p>${p.description}</p>
       <p class="price">${formatPrice(p.price)}</p>
@@ -169,3 +171,44 @@ function updateCartCount() {
 }
 
 document.addEventListener("DOMContentLoaded", updateCartCount);
+
+
+
+/* Product detail page */
+
+function createProductDetailpage() {
+  const id = Number(window.location.hash.slice(1));
+  const p = products.find(prod => prod.id === id);
+  const detail = document.getElementById("productDetail");
+  const notFound = document.getElementById("notFound");
+
+  if (!p) {
+    notFound.hidden = false;
+    return;
+  }
+
+  document.title = "240 Store | " + p.name;
+  detail.hidden = false;
+  detail.innerHTML = `
+    ${p.image
+      ? `<img class="productImage" src="${p.image}" alt="${p.name}">`
+      : `<div class="productImage">No image</div>`}
+    <div>
+      <h1>${p.name}</h1>
+      <p class="detailPrice"><strong>${formatPrice(p.price)}</strong></p>
+      <p>${p.description}</p>
+      <dl class="specs">
+        <div><dt>Category</dt><dd>${p.category}</dd></div>
+        <div><dt>Part number</dt><dd>240-${String(p.id).padStart(4, "0")}</dd></div>
+      </dl>
+      <button class="button" id="detailAddBtn">Add to cart</button>
+    </div>
+  `;
+
+  const btn = document.getElementById("detailAddBtn");
+  btn.addEventListener("click", () => {
+    addToCart(p.id);
+    btn.textContent = "Added";
+    setTimeout(() => btn.textContent = "Add to cart", 1000);
+  });
+}

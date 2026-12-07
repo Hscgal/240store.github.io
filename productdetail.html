@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>240 Store, Product detail</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="siteHeader">
+    <a class="logo" href="index.html"><strong>240 Store</strong></a>
+    <nav>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart (<span class="cartCount">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <p><a href="products.html">Back to all products</a></p>
+
+    <article id="productDetail" class="productDetail" hidden></article>
+
+    <section id="notFound" hidden>
+      <h1>Part not found</h1>
+      <p>We couldn't find that part. <a href="products.html">Browse all products</a></p>
+    </section>
+  </main>
+
+  <footer class="siteFooter">
+    <p><small>240 store is not a real business. Project Created for IvyTech SDEV 2026. HS</small></p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>createProductDetailpage();</script>
+</body>
+</html>
