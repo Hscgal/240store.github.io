@@ -235,6 +235,7 @@ th, td {
 .specs { 
   margin: 16px 0;
 }
+
 .specs div {
   display: flex;
   gap: 16px;
@@ -253,6 +254,7 @@ th, td {
     grid-template-columns: 1fr;
   }
 }
+
 
 .cardLink {
   display: block;
