@@ -21,7 +21,7 @@ function createProducts(containerId, list) {
     const card = document.createElement("article");
     card.className = "productCard";
     card.innerHTML = `
-      <a class="cardLink" href="product.html#${p.id}">
+      <a class="cardLink" href="productdetail.html#${p.id}">
         ${p.image
           ? `<img class="productImage" src="${p.image}" alt="${p.name}">`
           : `<div class="productImage">No image</div>`}
