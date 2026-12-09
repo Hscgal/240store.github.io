@@ -215,6 +215,30 @@ th, td {
   outline: 3px solid #000;
   outline-offset: 2px; 
 }
+/* user info form */
+.userInfoForm { 
+  max-width: 500px;
+  margin-top: 32px;
+}
+.formGroup { 
+  margin-bottom: 16px;
+}
+.formGroup label { 
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+.formGroup input { 
+  width: 100%;
+  padding: 8px;
+  font-size: 1rem;
+  border: 1px solid #000;
+}
+.formGroup input:user-invalid { 
+  border-color: red;
+}
+
+
 /* product detail page*/
 .productDetail {
   display: grid;
@@ -254,7 +278,6 @@ th, td {
     grid-template-columns: 1fr;
   }
 }
-
 
 .cardLink {
   display: block;

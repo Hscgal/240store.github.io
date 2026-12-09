@@ -78,14 +78,15 @@ function createCartpage() {
   const table = document.getElementById("cartTable");
   const summary = document.getElementById("cartSummary");
   const empty = document.getElementById("emptyCart");
+  const form = document.getElementById("userInfoForm");
 
   function render() {
     const cart = getCart();
     body.innerHTML = "";
-
     empty.hidden = cart.length > 0;
     table.hidden = cart.length === 0;
     summary.hidden = cart.length === 0;
+    form.hidden = cart.length === 0;
 
     let total = 0;
     cart.forEach(item => {
@@ -133,8 +134,9 @@ function createCartpage() {
     render();
   });
 
-  document.getElementById("checkoutBtn").addEventListener("click", () => {
-    alert("Checkout not availavle");
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    alert("Checkout not available at this time.");
   });
 
   render();
